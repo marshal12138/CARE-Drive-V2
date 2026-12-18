@@ -1,8 +1,6 @@
 # CareDrive-V2: Single-Trajectory Refinement Across Driving Planners
 
-**Xiao Ma<sup>†</sup>, Yijun Chen<sup>†</sup>, Zhiquan Hu, Jicheng Zhao, Lin Zhang, Ran Ji, Jie Huang, Changwang Zhang, Chuang Dai**
-
-<sup>†</sup> Xiao Ma and Yijun Chen contributed equally and share first authorship.
+**Xiao Ma, Yijun Chen, Zhiquan Hu, Jicheng Zhao, Lin Zhang, Ran Ji, Jie Huang, Changwang Zhang, Chuang Dai**
 
 ## Abstract
 
